@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>INS Camí de Mar - Calafell | Educación de Calidad</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background-color: #f4f7fc;
+            color: #1e2a3a;
+            line-height: 1.5;
+        }
+
+        /* Header y Navegación */
+        .top-bar {
+            background-color: #0a2b4e;
+            color: white;
+            padding: 10px 20px;
+            font-size: 0.85rem;
+            text-align: center;
+        }
+
+        .main-header {
+            background: linear-gradient(135deg, #0f3b5c 0%, #0a2b4e 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid #d4af37;
+        }
+
+        .main-header h1 {
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+        }
+
+        .main-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .award-badge {
+            background-color: #d4af37;
+            color: #0a2b4e;
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 0.8rem;
+            margin-top: 12px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        /* Sección Hero */
+        .hero {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            border-left: 6px solid #d4af37;
+        }
+
+        .hero h2 {
+            color: #0a2b4e;
+            margin-bottom: 15px;
+        }
+
+        /* Grid de Tarjetas */
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 5px solid #d4af37;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #0f3b5c;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .card li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .card li::before {
+            content: "✓";
+            color: #d4af37;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Sección Contacto y Equipo */
+        .contact-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-top: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+
+        .info-box h3 {
+            color: #0a2b4e;
+            border-left: 4px solid #d4af37;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+
+        .info-box p {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .directive-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .directive-item {
+            background: #f0f4f8;
+            padding: 8px 12px;
+            border-radius: 12px;
+            font-size: 0.9rem;
+        }
+
+        .directive-item strong {
+            color: #0a2b4e;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #0a2b4e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            font-size: 0.85rem;
+        }
+
+        /* Botón y detalles */
+        .btn {
+            display: inline-block;
+            background: #0a2b4e;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: #d4af37;
+            color: #0a2b4e;
+        }
+
+        @media (max-width: 768px) {
+            .main-header h1 {
+                font-size: 1.6rem;
+            }
+            .directive-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        📞 977685711 / 977695712 | ✉️ secretaria@inscamidemar.cat | 🕒 Atención: 10:00 - 13:00h
+    </div>
+
+    <div class="main-header">
+        <h1>🏫 INS Camí de Mar</h1>
+        <p>Calafell · Baix Penedès</p>
+        <div class="award-badge">🏆 Premi Catalunya d'Educació 2008 - Millor centre educatiu 🏆</div>
+    </div>
+
+    <div class="container">
+        <!-- Sección destacada -->
+        <div class="hero">
+            <h2>📚 Educando desde 1988 con excelencia e innovación</h2>
+            <p>Referente en secundaria, batxillerat y formación profesional en el Baix Penedès. Centro comprometido con la innovación educativa, el medio ambiente (Escoles Verdes) y la movilidad internacional (Erasmus+).</p>
+            <a href="https://www.inscamidemar.cat" target="_blank" class="btn">🌐 Visitar web oficial</a>
+        </div>
+
+        <!-- Oferta Educativa (Información real extraída) -->
+        <div class="grid-cards">
+            <div class="card">
+                <h3>📖 ESO</h3>
+                <ul>
+                    <li>Educació Secundària Obligatòria</li>
+                    <li>Aula d'acollida</li>
+                    <li>Programa de tutoria entre iguals</li>
+                    <li>Servei de mediació</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🎓 Batxillerat</h3>
+                <ul>
+                    <li>Batxillerat científic i tecnològic</li>
+                    <li>Batxillerat humanístic i social</li>
+                    <li>Preparació proves PAU</li>
+                    <li>Sortides culturals i científiques</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>💻 Cicles Formatius</h3>
+                <ul>
+                    <li><strong>CFGM</strong> Sistemes Microinformàtics i Xarxes (SMX)</li>
+                    <li><strong>CFGM</strong> Gestió Administrativa (GA)</li>
+                    <li>👨‍💻 Nous cicles implantats recentment</li>
+                    <li>🌍 Pràctiques internacionals amb Erasmus+</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Proyectos estrella -->
+        <div class="grid-cards">
+            <div class="card">
+                <h3>🌿 Projectes Verds</h3>
+                <ul>
+                    <li>Escoles Verdes</li>
+                    <li>XIV Concurs de Fotografia Naturalista</li>
+                    <li>Activitats de conscienciació ambiental</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>✈️ Erasmus+</h3>
+                <ul>
+                    <li>Mobilitat internacional a Irlanda (Cork)</li>
+                    <li>Pràctiques en empreses estrangeres</li>
+                    <li>Beques per a alumnes de CFGM</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🎨 Activitats Complementàries</h3>
+                <ul>
+                    <li>Revista escolar</li>
+                    <li>Grup artístic CAU</li>
+                    <li>Sortides curriculars</li>
+                    <li>Fira FP Baix Penedès</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Contacto y Equipo Directivo -->
+        <div class="contact-section">
+            <div class="info-box">
+                <h3>📍 Secretaria i Contacte</h3>
+                <p>📞 Telèfon: <strong>977685711 / 977695712</strong></p>
+                <p>✉️ Email: <strong>secretaria@inscamidemar.cat</strong></p>
+                <p>🕒 Horari Atenció Pública: <strong>Dilluns a Divendres de 10:00 a 13:00h</strong></p>
+                <p>📍 Ubicació: Calafell (Baix Penedès), Catalunya</p>
+                <p style="margin-top: 15px;">📄 <strong>Tràmits disponibles:</strong> Convalidacions, beques, homologació de títols estrangers i preinscripció.</p>
+            </div>
+            <div class="info-box">
+                <h3>👥 Equip Directiu</h3>
+                <div class="directive-list">
+                    <div class="directive-item"><strong>Director:</strong> Rubén Fortuny</div>
+                    <div class="directive-item"><strong>Cap d'estudis:</strong> Marina Barea</div>
+                    <div class="directive-item"><strong>Secretari:</strong> Artur Valbuena</div>
+                </div>
+                <h3 style="margin-top: 20px;">📋 Consell Escolar</h3>
+                <div class="directive-list">
+                    <div class="directive-item">Representants Famílies: Míriam Serrano, Noèlia González</div>
+                    <div class="directive-item">Representants Alumnes: Pau Esquius, Max Yepes, Jon Jover</div>
+                    <div class="directive-item">Representants Professorat: Robert López, Rosanna Rion, Mònica Milián</div>
+                    <div class="directive-item">AMPA: Cèsar Uribarri</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Institut Camí de Mar · Educació Secundària, Batxillerat i FP · Calafell</p>
+        <p>© 2025 · Web informativa no oficial inspirada en el centre | Premi Catalunya d'Educació 2008</p>
+        <p style="margin-top: 10px; font-size: 0.7rem;">📌 Per a tràmits oficials, preinscripció o beques, consulta el web de la Generalitat o el centre.</p>
+    </div>
+
+    <script>
+        // Pequeño script para dar efecto de año dinámico en el footer si se quiere, aunque ya está estático.
+        // Sin funcionalidad compleja para mantener la limpieza.
+        console.log("Web INS Camí de Mar - Versión Mejorada");
+    </script>
+</body>
+</html>
